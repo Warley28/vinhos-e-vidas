@@ -685,6 +685,19 @@ p{line-height:1.6;max-width:30em}
   .vv-nums{grid-template-columns:1fr;gap:calc(var(--u)*3)} .vv-nums .num b{font-size:calc(var(--u)*10)} .sem-legenda{height:auto}
 }
 #girar .vv .l{opacity:1;transform:none}
+/* cover line (never all caps, per the brand rule) */
+.capa-lanc{font-family:var(--serif);font-style:italic;font-size:calc(var(--fb)*2);line-height:1.1;color:var(--creme);max-width:none;text-align:center;margin-bottom:calc(var(--u)*-1)}
+/* sponsor QR on the closing slide */
+.qr-final{position:absolute;z-index:3;right:max(var(--px),env(safe-area-inset-right,0px));bottom:calc(var(--u)*9.5);margin:0;display:flex;align-items:center;gap:calc(var(--u)*1.8)}
+.qr-final img{order:2;width:calc(var(--u)*12);min-width:112px;height:auto;display:block;box-shadow:0 calc(var(--u)*1) calc(var(--u)*3) rgba(0,0,0,.45)}
+.qr-final figcaption{display:flex;flex-direction:column;gap:.4em;text-align:right}
+.qr-final b{font-family:var(--serif);font-weight:400;font-size:calc(var(--fb)*1.7);line-height:1;color:var(--ouro)}
+.qr-final span{font-size:var(--fe);letter-spacing:.2em;text-transform:uppercase;color:rgba(244,238,227,.75);max-width:14em;line-height:1.6}
+@media (orientation:portrait){
+  .qr-final{position:relative;right:auto;bottom:auto;margin-top:calc(var(--u)*4);justify-content:flex-start}
+  .qr-final img{order:0;width:34vw} .qr-final figcaption{text-align:left}
+}
+@media (orientation:landscape){ .com-qr>.col{max-width:calc(100% - max(var(--u)*30,270px))} .com-qr .contato{gap:calc(var(--u)*1.4) calc(var(--u)*3.2)} }
 </style>
 
 <div id="palco">
@@ -696,9 +709,9 @@ p{line-height:1.6;max-width:30em}
 
   <main id="deck">
     <section class="s centro capa-s capa-vv" data-cap="Vinhos &amp; Vidas" data-foto="img/capa_desfocada.jpg" data-pos="50% 65%" data-veu="leve" data-fundo="marinho" data-forma="poeira" data-o="0">
-      <div class="col" style="align-items:center;gap:calc(var(--u)*3)">
+      <div class="col" style="align-items:center;gap:calc(var(--u)*2.8)">
+        <p class="capa-lanc" data-a>Lançamento da 3ª edição do</p>
         <svg class="vv" data-vv role="img" aria-label="Vinhos &amp; Vidas" style="width:min(calc(var(--u)*50),84vw)"></svg>
-        <p class="capa-data" data-a>3ª edição <i>·</i> 5 de junho de 2027</p>
         <img class="capa-selo" data-a src="img/simbolo.png" alt="Bruma Alta">
       </div>
     </section>
@@ -890,7 +903,7 @@ p{line-height:1.6;max-width:30em}
       </div>
     </section>
 
-    <section class="s base" data-cap="Vinhos &amp; Vidas" data-foto="img/uvas.jpg" data-pos="50% 50%" data-veu="forte" data-forma="selo" data-x="2.1" data-y=".95" data-s=".46" data-o=".95" data-yp="1.2" data-sp=".33">
+    <section class="s base com-qr" data-cap="Vinhos &amp; Vidas" data-foto="img/uvas.jpg" data-pos="50% 50%" data-veu="forte" data-forma="selo" data-x="2.1" data-y=".95" data-s=".46" data-o=".95" data-yp="1.2" data-sp=".33">
       <div class="col" style="gap:calc(var(--u)*2.8)">
         <p class="frase" style="font-size:calc(var(--fx)*.66);max-width:none"><span class="tit"><span>Bons vinhos</span></span><span class="tit"><span>ficam na memória.</span></span><span class="tit"><span><em>Grandes gestos</em></span></span><span class="tit"><span><em>transformam vidas.</em></span></span></p>
         <div class="regua" data-a></div>
@@ -901,6 +914,10 @@ p{line-height:1.6;max-width:30em}
           <span><small>Instagram</small>@brumaalta</span>
         </div>
       </div>
+      <figure class="qr-final" data-a>
+        <img src="img/qr-patrocinio.png" alt="QR code para o cadastro de patrocinadores">
+        <figcaption><b>Seja patrocinador</b><span>Aponte a câmera e deixe seus dados.</span></figcaption>
+      </figure>
     </section>
 
   </main>
