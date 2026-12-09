@@ -698,6 +698,16 @@ p{line-height:1.6;max-width:30em}
   .qr-final img{order:0;width:34vw} .qr-final figcaption{text-align:left}
 }
 @media (orientation:landscape){ .com-qr>.col{max-width:calc(100% - max(var(--u)*30,270px))} .com-qr .contato{gap:calc(var(--u)*1.4) calc(var(--u)*3.2)} }
+/* causa: valores por edição */
+.causa-nums{gap:calc(var(--u)*5)}
+.causa-nums .num b{font-size:calc(var(--u)*7.4)}
+/* benefício fiscal */
+.fiscal{display:grid;grid-template-columns:repeat(2,minmax(0,auto));justify-content:start;gap:calc(var(--u)*7)}
+.fiscal div{display:flex;flex-direction:column;gap:.35em;border-top:1px solid rgba(207,179,139,.35);padding-top:calc(var(--u)*1.6)}
+.fiscal b{font-family:var(--serif);font-weight:400;font-size:calc(var(--u)*8);line-height:.95;color:var(--ti);white-space:nowrap}
+.fiscal span{font-family:var(--serif);font-style:italic;font-size:calc(var(--fb)*1.4);color:var(--ac)}
+.fiscal small{font-size:var(--fe);letter-spacing:.3em;text-transform:uppercase;color:var(--tx);margin-top:.6em}
+@media (orientation:portrait){ .fiscal{grid-template-columns:1fr;gap:calc(var(--u)*4)} .causa-nums .num b{font-size:calc(var(--u)*9)} }
 </style>
 
 <div id="palco">
@@ -705,10 +715,10 @@ p{line-height:1.6;max-width:30em}
   <canvas id="gl" aria-hidden="true"></canvas>
   <div class="grao"></div>
 
-  <div class="topo"><img class="simbolo" src="img/simbolo.png" alt="Bruma Alta"><span id="capitulo">Vinhos &amp; Vidas</span></div>
+  <div class="topo"><img class="simbolo" src="img/simbolo.png" alt="Bruma Alta"><span id="capitulo"></span></div>
 
   <main id="deck">
-    <section class="s centro capa-s capa-vv" data-cap="Vinhos &amp; Vidas" data-foto="img/capa_desfocada.jpg" data-pos="50% 65%" data-veu="leve" data-fundo="marinho" data-forma="poeira" data-o="0">
+    <section class="s centro capa-s capa-vv" data-cap="" data-foto="img/capa_desfocada.jpg" data-pos="50% 65%" data-veu="leve" data-fundo="marinho" data-forma="poeira" data-o="0">
       <div class="col" style="align-items:center;gap:calc(var(--u)*2.8)">
         <p class="capa-lanc" data-a>Lançamento da 3ª edição do</p>
         <svg class="vv" data-vv role="img" aria-label="Vinhos &amp; Vidas" style="width:min(calc(var(--u)*50),84vw)"></svg>
@@ -716,28 +726,44 @@ p{line-height:1.6;max-width:30em}
       </div>
     </section>
 
-    <section class="s" data-cap="Vinhos &amp; Vidas · Em uma tela" data-fundo="noite" data-forma="poeira" data-o="0">
-      <div class="col" style="gap:calc(var(--u)*3)">
-        <h2 style="font-size:calc(var(--fh)*.74)"><span class="tit"><span>Vinhos do Cerrado Mineiro.</span></span><span class="tit"><span>A primeira garrafa saiu por R$ 50 mil.</span></span><span class="tit"><span><em>A segunda, por R$ 80 mil.</em></span></span></h2>
-        <ol class="painel4 revela enxuto">
-          <li style="--k:0"><div class="m"><img data-src="img/plantio_pessoal.jpg" alt="Iêda e Roni plantando as primeiras mudas" style="object-position:62% 50%"></div><div class="tx" data-a><h3>Origem</h3><p>Do café ao vinho.</p></div></li>
-          <li style="--k:1"><div class="m"><img data-src="img/vinhedo.jpg" alt="Vinhedo da Bruma Alta"></div><div class="tx" data-a><h3>Terra</h3><p>1.080 metros de altitude.</p></div></li>
-          <li style="--k:2"><div class="m"><img data-src="img/garrafa_mao.jpg" alt="Garrafa Bruma Alta" style="object-position:30% 50%"></div><div class="tx" data-a><h3>Garrafa</h3><p>Nenhuma à venda.</p></div></li>
-          <li style="--k:3"><div class="m"><img data-src="img/lance2.jpg" alt="Lance no leilão beneficente" style="object-position:50% 30%"></div><div class="tx" data-a><h3>Causa</h3><p>Hospital do Câncer de Patrocínio.</p></div></li>
+    <section class="s claro" data-cap="Bruma Alta · Origens" data-tom="claro" data-fundo="papel" data-forma="poeira" data-o="0">
+      <div class="col" style="gap:calc(var(--u)*1.6);padding-top:calc(var(--u)*2)">
+        <div class="sobre" data-a>Quem somos · quatro gerações</div>
+        <h2 style="font-size:calc(var(--fh)*.72)"><span class="tit"><span>O patrimônio não foi conquistado.</span></span><span class="tit"><span><em>Foi conservado.</em></span></span></h2>
+        <ol class="geracoes" data-a>
+          <li><figure><img data-src="img/honorato.jpg" alt="Coronel Honorato Martins Borges e Perciliana de Aguiar" style="object-position:50% 4%"></figure><small>I</small><h3>Coronel Honorato Martins Borges <i>&amp;</i> Perciliana de Aguiar</h3><p>Um dos fundadores de Patrocínio. A terra e a pecuária.</p></li>
+          <li><figure><img data-src="img/retrato.jpg" alt="Pedro Martins Borges e Leonor Alves Borges" style="object-position:50% 30%;transform:scale(1.12);transform-origin:50% 42%"></figure><small>II</small><h3>Pedro Martins Borges <i>&amp;</i> Leonor Alves Borges</h3><p>A continuidade do patrimônio.</p></li>
+          <li><figure><img data-src="img/alaor.jpg" alt="Alaor Ribeiro Paiva e Conceição Borges Paiva" style="object-position:50% 12%"></figure><small>III</small><h3>Alaor Ribeiro Paiva <i>&amp;</i> Conceição Borges Paiva</h3><p>A consolidação da família e a bacia leiteira.</p></li>
+          <li><figure><img data-src="img/casal_terra.jpg" alt="Roni de Moraes Leme e Iêda Maria Paiva" style="object-position:58% 35%"></figure><small>IV</small><h3>Roni de Moraes Leme <i>&amp;</i> Iêda Maria Paiva</h3><p>O café, o vinho e a Bruma Alta.</p></li>
         </ol>
       </div>
     </section>
 
-    <section class="s claro t-esq" style="--sw:46%" data-cap="Vinhos &amp; Vidas · Quem somos" data-tom="claro" data-fundo="papel" data-forma="poeira" data-o="0">
-      <figure class="sangra" style="--op:62% 40%"><img data-src="img/casal_cafe.jpg" alt="Iêda Maria Paiva e Roni de Moraes Leme no cafezal"></figure>
-      <div class="col" style="gap:calc(var(--u)*2.6)">
-        <div class="sobre" data-a>Iêda Maria Paiva e Roni de Moraes Leme</div>
-        <h2><span class="tit"><span>Do café</span></span><span class="tit"><span><em>ao vinho.</em></span></span></h2>
-        <p data-a>Quatro gerações na terra, no Cerrado Mineiro. As primeiras videiras vieram em 2022; a primeira vindima, em 2024.</p>
-        <p class="lead" data-a>Em 2025, criamos o Vinhos &amp; Vidas.</p>
+    <section class="s t-esq" style="--sw:55%" data-cap="Bruma Alta · A família" data-fundo="terra" data-forma="poeira" data-o="0">
+      <figure class="sangra" style="--op:62% 40%"><img data-src="img/casal_cafe.jpg" alt="Iêda e Roni no cafezal"><figcaption>Iêda Maria Paiva e Roni de Moraes Leme</figcaption></figure>
+      <div class="col">
+        <div class="sobre" data-a>A família</div>
+        <h2><span class="tit"><span>Gerações de</span></span><span class="tit"><span><em>know-how no campo.</em></span></span></h2>
+        <p data-a>Iêda Maria Paiva, filha de Alaor Ribeiro Paiva e Conceição Borges Paiva, casou-se com Roni de Moraes Leme. Juntos, organizaram as fazendas e trouxeram uma nova vocação: o café de qualidade para exportação.</p>
+        <p class="lead" data-a>Depois de tudo organizado, veio a decisão de plantar uvas.</p>
       </div>
     </section>
 
+    <section class="s" data-cap="Bruma Alta · Linha do tempo" data-fundo="preto" data-forma="poeira" data-o="0">
+      <div class="col" style="gap:calc(var(--u)*2.2)">
+        <div class="sobre" data-a>Linha do tempo</div>
+        <h2 style="font-size:calc(var(--fh)*.8)"><span class="tit"><span>Do primeiro vinhedo à <em>3ª edição.</em></span></span></h2>
+        <div class="demanda q6 q7 anos" data-a>
+          <figure><div class="m"><img data-src="img/plantio_pessoal.jpg" alt="Iêda e Roni plantando as primeiras mudas" style="object-position:62% 50%"></div><h3>2022</h3><p>Plantio do primeiro vinhedo, para vinhos finos.</p></figure>
+          <figure><div class="m"><img data-src="img/vindima.jpg" alt="Cacho colhido na primeira vindima" style="object-position:45% 50%"></div><h3>2024</h3><p>A primeira vindima.</p></figure>
+          <figure><div class="m"><img data-src="img/rotulo_prima.jpg" alt="Garrafa Prima Safra" style="object-position:50% 40%"></div><h3>2024</h3><p>O rótulo Prima Safra.</p></figure>
+          <figure><div class="m"><img data-src="img/aerea.jpg" alt="Plantio do vinhedo na Fazenda Mata" style="object-position:55% 50%"></div><h3>2024</h3><p>Plantio na Fazenda Mata.</p></figure>
+          <figure><div class="m"><img data-src="img/garrafa_tronco.jpg" alt="Garrafa Bruma Alta e taça do Vinhos &amp; Vidas" style="object-position:45% 50%"></div><h3>2025</h3><p>O 1º Vinhos &amp; Vidas.</p></figure>
+          <figure><div class="m"><img data-src="img/pc_garrafas.jpg" alt="Garrafas Bruma Alta" style="object-position:50% 55%"></div><h3>2026</h3><p>Black Tie, 2ª edição do Vinhos &amp; Vidas e lançamento do Patronus.</p></figure>
+          <figure class="futuro"><div class="m"><img data-src="img/futuro_barrica.jpg" alt="Barricas em repouso"><span class="breve">Junho</span></div><h3>2027</h3><p>A 3ª edição do Vinhos &amp; Vidas.</p></figure>
+        </div>
+      </div>
+    </section>
     <section class="s com-trio" data-cap="Vinhos &amp; Vidas · O encontro" data-fundo="marinho" data-forma="poeira" data-o="0">
       <div class="trio">
         <figure style="--k:0;--op:58% 50%"><img data-src="img/vv_casal_tapete.jpg" alt="Casal de convidados no tapete azul do Vinhos &amp; Vidas"></figure>
@@ -746,7 +772,7 @@ p{line-height:1.6;max-width:30em}
       </div>
       <div class="col" style="gap:calc(var(--u)*2.6)">
         <h2 style="font-size:calc(var(--fh)*.8)"><span class="tit"><span>Algumas noites</span></span><span class="tit"><span>ficam na memória.</span></span><span class="tit"><span><em>Outras deixam</em></span></span><span class="tit"><span><em>um legado.</em></span></span></h2>
-        <p data-a>Vinho, gastronomia e música numa noite. Toda a arrecadação vai para o Hospital do Câncer de Patrocínio.</p>
+        <p data-a>Vinho, gastronomia e música numa noite. O leilão vai inteiro para o Hospital do Câncer de Patrocínio.</p>
       </div>
     </section>
 
@@ -758,7 +784,7 @@ p{line-height:1.6;max-width:30em}
           <div class="num"><b><small class="pre">R$</small>50<em>mil</em></b><span>A primeira garrafa</span></div>
           <div class="num"><b><small class="pre">R$</small>80<em>mil</em></b><span>A segunda garrafa</span></div>
         </div>
-        <p data-a>Em cada edição, leiloamos a primeira garrafa da safra. Quem arremata leva uma peça única. O valor vai inteiro para o Hospital.</p>
+        <p data-a>Em cada edição, leiloamos a primeira garrafa da safra. 100% do leilão vai para o Hospital; os custos da noite ficam com os patrocinadores.</p>
       </div>
     </section>
 
@@ -766,8 +792,12 @@ p{line-height:1.6;max-width:30em}
       <figure class="sangra esq" style="--op:50% 50%"><img data-src="img/hospital.jpg" alt="Hospital do Câncer de Patrocínio"></figure>
       <div class="col" style="gap:calc(var(--u)*2.6)">
         <div class="sobre" data-a>A causa</div>
-        <h2 style="font-size:calc(var(--fh)*.92)"><span class="tit"><span>Quase R$ 500 mil</span></span><span class="tit"><span><em>em duas edições.</em></span></span></h2>
-        <p data-a>Cem por cento para o Hospital do Câncer de Patrocínio Dr. José Figueiredo.</p>
+        <h2 style="font-size:calc(var(--fh)*.92)"><span class="tit"><span>Mais de R$ 740 mil</span></span><span class="tit"><span><em>em duas edições.</em></span></span></h2>
+        <div class="nums vv-nums causa-nums" data-a style="--n:2">
+          <div class="num"><b><small class="pre">R$</small>188<em>mil</em></b><span>2025 · 1ª edição</span></div>
+          <div class="num"><b><small class="pre">R$</small>554<em>mil</em></b><span>2026 · 2ª edição</span></div>
+        </div>
+        <p data-a>Arrecadados para o Hospital do Câncer de Patrocínio Dr. José Figueiredo.</p>
         <p class="fonte" data-a>hcpatrocinio.com.br</p>
       </div>
     </section>
@@ -867,7 +897,7 @@ p{line-height:1.6;max-width:30em}
           <li><b>Uma causa</b><span>Ao lado do Hospital do Câncer de Patrocínio.</span></li>
           <li><b>Uma sala</b><span>Quem decide na região, na mesma noite.</span></li>
           <li><b>Presença</b><span>No palco, nas peças e no cerimonial.</span></li>
-          <li><b>Benefício fiscal</b><span>Na doação direta ao Hospital, conforme a lei vigente.</span></li>
+          <li><b>Benefício fiscal</b><span>Pela Lei de Incentivo, com parte do Imposto de Renda.</span></li>
         </ul>
       </div>
     </section>
@@ -903,6 +933,18 @@ p{line-height:1.6;max-width:30em}
       </div>
     </section>
 
+
+    <section class="s" data-cap="Vinhos &amp; Vidas · Benefício fiscal" data-fundo="noite" data-forma="poeira" data-o="0">
+      <div class="col" style="gap:calc(var(--u)*3)">
+        <div class="sobre" data-a>Benefícios adicionais</div>
+        <h2 style="font-size:calc(var(--fh)*.8)"><span class="tit"><span>Parte do imposto,</span></span><span class="tit"><span><em>direto para o Hospital.</em></span></span></h2>
+        <div class="fiscal" data-a>
+          <div><b>até 6%</b><span>do IR devido</span><small>Pessoas físicas</small></div>
+          <div><b>até 1%</b><span>do IRPJ</span><small>Pessoas jurídicas · Lucro Real</small></div>
+        </div>
+        <p data-a>Pela Lei de Incentivo Fiscal, o patrocinador destina parte do Imposto de Renda ao Hospital do Câncer de Patrocínio, sem custo adicional: apenas redireciona tributos já previstos.</p>
+      </div>
+    </section>
     <section class="s base com-qr" data-cap="Vinhos &amp; Vidas" data-foto="img/uvas.jpg" data-pos="50% 50%" data-veu="forte" data-forma="selo" data-x="2.1" data-y=".95" data-s=".46" data-o=".95" data-yp="1.2" data-sp=".33">
       <div class="col" style="gap:calc(var(--u)*2.8)">
         <p class="frase" style="font-size:calc(var(--fx)*.66);max-width:none"><span class="tit"><span>Bons vinhos</span></span><span class="tit"><span>ficam na memória.</span></span><span class="tit"><span><em>Grandes gestos</em></span></span><span class="tit"><span><em>transformam vidas.</em></span></span></p>
@@ -939,7 +981,7 @@ p{line-height:1.6;max-width:30em}
   <nav class="barra-nav" aria-label="Navegação da apresentação">
     <button class="nav ant" id="ant" aria-label="Slide anterior"></button>
     <div class="trilho" id="trilho"><i></i></div>
-    <div class="conta" id="conta">01 <small>/ 16</small></div>
+    <div class="conta" id="conta">01 <small>/ 18</small></div>
     <button class="nav" id="prox" aria-label="Próximo slide"></button>
     <button class="nav tela" id="tela" aria-label="Tela cheia"></button>
   </nav>
