@@ -710,6 +710,16 @@ p{line-height:1.6;max-width:30em}
 @media (orientation:portrait){ .fiscal{grid-template-columns:1fr;gap:calc(var(--u)*4)} .causa-nums .num b{font-size:calc(var(--u)*9)} }
 .bt-lista li{padding:.7em 0}
 .bt-lista strong{font-weight:500;color:var(--ti)}
+/* slide do QR grande */
+.qr-s{display:grid;grid-template-columns:1fr auto;align-items:center;column-gap:calc(var(--u)*8)}
+.qr-s .col{max-width:none}
+.qr-s h2{font-size:calc(var(--fh)*1.05)}
+.qr-grande{margin:0;padding:calc(var(--u)*2.2);background:#F4EEE3;box-shadow:0 calc(var(--u)*2) calc(var(--u)*6) rgba(0,0,0,.45)}
+.qr-grande img{display:block;width:min(58vh,calc(var(--u)*46));height:auto;image-rendering:pixelated}
+@media (orientation:portrait){
+  .qr-s{grid-template-columns:1fr;row-gap:calc(var(--u)*5);align-content:center}
+  .qr-grande{justify-self:center} .qr-grande img{width:min(70vw,48vh)}
+}
 </style>
 
 <div id="palco">
@@ -976,6 +986,17 @@ p{line-height:1.6;max-width:30em}
         <p data-a>Pela Lei de Incentivo Fiscal, o patrocinador destina parte do Imposto de Renda ao Hospital do Câncer de Patrocínio, sem custo adicional: apenas redireciona tributos já previstos.</p>
       </div>
     </section>
+    <section class="s qr-s" data-cap="Vinhos &amp; Vidas · Seja patrocinador" data-fundo="marinho" data-forma="poeira" data-o="0">
+      <div class="col" style="gap:calc(var(--u)*2.6)">
+        <div class="sobre" data-a>3ª edição · 5 de junho de 2027</div>
+        <h2><span class="tit"><span>Seja</span></span><span class="tit"><span><em>patrocinador.</em></span></span></h2>
+        <p data-a>Aponte a câmera do celular para o código e deixe seus dados. Nós entramos em contato.</p>
+      </div>
+      <figure class="qr-grande" data-a>
+        <img src="img/qr-patrocinio.png" alt="QR code para o cadastro de patrocinadores">
+      </figure>
+    </section>
+
     <section class="s base com-qr" data-cap="Vinhos &amp; Vidas" data-foto="img/uvas.jpg" data-pos="50% 50%" data-veu="forte" data-forma="selo" data-x="2.1" data-y=".95" data-s=".46" data-o=".95" data-yp="1.2" data-sp=".33">
       <div class="col" style="gap:calc(var(--u)*2.8)">
         <p class="frase" style="font-size:calc(var(--fx)*.66);max-width:none"><span class="tit"><span>Bons vinhos</span></span><span class="tit"><span>ficam na memória.</span></span><span class="tit"><span><em>Grandes gestos</em></span></span><span class="tit"><span><em>transformam vidas.</em></span></span></p>
@@ -1012,7 +1033,7 @@ p{line-height:1.6;max-width:30em}
   <nav class="barra-nav" aria-label="Navegação da apresentação">
     <button class="nav ant" id="ant" aria-label="Slide anterior"></button>
     <div class="trilho" id="trilho"><i></i></div>
-    <div class="conta" id="conta">01 <small>/ 20</small></div>
+    <div class="conta" id="conta">01 <small>/ 21</small></div>
     <button class="nav" id="prox" aria-label="Próximo slide"></button>
     <button class="nav tela" id="tela" aria-label="Tela cheia"></button>
   </nav>
