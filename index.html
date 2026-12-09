@@ -708,6 +708,8 @@ p{line-height:1.6;max-width:30em}
 .fiscal span{font-family:var(--serif);font-style:italic;font-size:calc(var(--fb)*1.4);color:var(--ac)}
 .fiscal small{font-size:var(--fe);letter-spacing:.3em;text-transform:uppercase;color:var(--tx);margin-top:.6em}
 @media (orientation:portrait){ .fiscal{grid-template-columns:1fr;gap:calc(var(--u)*4)} .causa-nums .num b{font-size:calc(var(--u)*9)} }
+.bt-lista li{padding:.7em 0}
+.bt-lista strong{font-weight:500;color:var(--ti)}
 </style>
 
 <div id="palco">
@@ -816,10 +818,38 @@ p{line-height:1.6;max-width:30em}
     <section class="s t-esq" style="--sw:50%" data-cap="Vinhos &amp; Vidas · Black Tie" data-fundo="preto" data-forma="poeira" data-o="0">
       <figure class="sangra" style="--op:33% 40%"><img data-src="img/bt_casal.jpg" alt="Casal de convidados diante do painel do Black Tie Petit Comité"></figure>
       <div class="col" style="gap:calc(var(--u)*2.6)">
-        <div class="sobre" data-a>Black Tie · 4 de junho de 2027</div>
-        <h2><span class="tit"><span>Um círculo que</span></span><span class="tit"><span><em>escolhe o vinho.</em></span></span></h2>
-        <p data-a>Na véspera do Vinhos &amp; Vidas. Em 2026, foram os convidados do Black Tie que escolheram o corte do <strong>Patronus</strong>.</p>
+        <div class="sobre" data-a>Na véspera · sexta, 4 de junho de 2027</div>
+        <h2><span class="tit"><span>Black Tie</span></span><span class="tit"><span><em>Bruma Alta.</em></span></span></h2>
+        <p data-a>Um dia antes do Vinhos &amp; Vidas, um círculo menor se reúne em traje de gala. É um encontro reservado para quem compartilha da visão que estamos construindo.</p>
+        <p class="lead" data-a>A noite abre o fim de semana.</p>
       </div>
+    </section>
+
+    <section class="s com-trio" data-cap="Black Tie · A noite" data-fundo="noite" data-forma="poeira" data-o="0">
+      <div class="trio">
+        <figure style="--k:0;--op:50% 35%"><img data-src="img/pc_sommelier.jpg" alt="Sommelier serve as amostras no Black Tie"></figure>
+        <figure style="--k:1;--op:50% 50%"><img data-src="img/pc_caviar.jpg" alt="Serviço de caviar no jantar do Black Tie"></figure>
+        <figure style="--k:2;--op:45% 40%"><img data-src="img/pc_sax.jpg" alt="Saxofonista no Black Tie Petit Comité"></figure>
+      </div>
+      <div class="col" style="gap:calc(var(--u)*2.4)">
+        <h2 style="font-size:calc(var(--fh)*.7)"><span class="tit"><span>Um jantar que</span></span><span class="tit"><span><em>escolhe o vinho.</em></span></span></h2>
+        <ul class="lista razoes-vv bt-lista" data-a>
+          <li><b>Degustação</b><span>As amostras da safra, servidas à mesa.</span></li>
+          <li><b>Jantar</b><span>Alta gastronomia e música ao vivo.</span></li>
+          <li><b>A escolha</b><span>Em 2026, os convidados escolheram o corte do <strong>Patronus</strong>.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="s filme" data-cap="Black Tie · O filme" data-fundo="preto" data-forma="poeira" data-o="0">
+      <video class="tela" data-video="video/filme-black-tie.mp4" poster="video/filme-black-tie-capa.jpg" playsinline preload="none" aria-label="Filme do Black Tie Petit Comité 2026"></video>
+      <div class="veu"></div>
+      <button class="play-btn" type="button" aria-label="Assistir ao filme"></button>
+      <div class="info">
+        <div class="sobre" data-a>O filme · 1 min 14 s</div>
+        <h2><span class="tit"><span>Black Tie</span></span><span class="tit"><span><em>Petit Comité 2026.</em></span></span></h2>
+      </div>
+      <div class="progresso"><i></i></div>
     </section>
 
     <section class="s claro" data-cap="Vinhos &amp; Vidas · Duas noites" data-tom="claro" data-fundo="papel" data-forma="poeira" data-o="0">
@@ -829,7 +859,7 @@ p{line-height:1.6;max-width:30em}
           <article data-a>
             <div class="dia">04<small>jun</small></div>
             <h3>Black Tie</h3>
-            <p>Sexta-feira · horário e local em breve</p>
+            <p>Sexta-feira · jantar de gala · horário e local em breve</p>
           </article>
           <article class="vv-n" data-a>
             <div class="dia">05<small>jun</small></div>
@@ -981,7 +1011,7 @@ p{line-height:1.6;max-width:30em}
   <nav class="barra-nav" aria-label="Navegação da apresentação">
     <button class="nav ant" id="ant" aria-label="Slide anterior"></button>
     <div class="trilho" id="trilho"><i></i></div>
-    <div class="conta" id="conta">01 <small>/ 18</small></div>
+    <div class="conta" id="conta">01 <small>/ 20</small></div>
     <button class="nav" id="prox" aria-label="Próximo slide"></button>
     <button class="nav tela" id="tela" aria-label="Tela cheia"></button>
   </nav>
